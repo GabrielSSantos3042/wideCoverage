@@ -1,0 +1,159 @@
+header {
+    margin-left: 42px;
+    margin-top: 32px;
+}
+
+* {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 595.18px;
+    height: 500px;
+    display: inline-block;
+    margin-left: 120px;
+    margin-top: 163px;
+
+}
+
+.li-header {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #17233D;
+    margin-top: 15px;
+    margin-right: 32px;
+    cursor: pointer;
+}
+
+.button-header{
+    background: #6FBF44;
+    border-radius: 6px;
+    width: 124px;
+    height: 51px;
+    border: 1px solid #4CB538;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+h1{
+width: 582px;
+height: 164px;
+font-weight: 700;
+font-size: 62px;
+line-height: 82px;
+letter-spacing: 0.596154px;
+color: #161A49;
+margin-bottom: 47px;
+
+}
+
+section{
+    display: inline-block;
+    margin-left: 85px;
+     
+    
+}
+
+p{
+width: 493px;
+height: 99px;
+line-height: 33px;
+margin-top: 47px;
+margin-bottom: 55px;
+font-weight: 400;
+font-size: 18px;
+letter-spacing: 0.5px;
+color: #4B505A;
+
+
+}
+
+.button-section{
+font-weight: 500;
+font-size: 18px;
+line-height: 27px;
+letter-spacing: 1px;
+color: #6FBF44;
+background: #ffffff;
+border: none;
+margin-bottom: 114px;
+cursor: pointer;
+}
+
+main{
+    display: inline-block;
+ }
+
+@media screen and (max-width: 900px) {
+  header {
+    margin: 0;
+    display:block;
+    width: 100%;
+  }
+
+  .li-header {
+    display: none; 
+  }
+
+  main, section {
+    display: block;
+    text-align: center; /* centraliza tudo */
+    margin: 0 auto; /* centraliza horizontalmente */
+  }
+
+  .logo {
+    width: 312px;
+    height: 288px;
+    margin: 40px auto 0 auto;
+    position: absolute;
+    bottom: 22px;
+    left: 0;
+    right: 0;
+  }
+
+  h1 {
+    width: 90%;/* ajusta largura */
+    font-size: 28px;
+    line-height: 36px;
+    margin: 76px auto 0 auto;
+    text-align: center;
+    height: auto;
+    
+  }
+
+  p {
+    width: 80%;
+    height: auto;
+    font-size: 16px;
+    line-height: 28px;
+    margin:20px auto 0;
+    text-align: center;
+  }
+
+  .button-section {
+    margin:26px auto 60px;
+  }
+  .button-header{
+    margin: 17px 15px 0 auto;
+    width: 91px;
+    height: 31px; 
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 1px;
+    display: block;
+
+
+  }
+
+
+  }
+
